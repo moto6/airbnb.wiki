@@ -10,6 +10,8 @@ team-20의 airbnb 위키 페이지 입니다
 ## 테이블
 
 
+
+
 ### 메인페이지 json
 <details>
 <summary> 펼치기/접기 </summary>
