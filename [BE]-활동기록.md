@@ -80,3 +80,32 @@ boolean 좋아요 누른 숙소?
 # 카카오 지도 api
 # JDBC templete 추가학습(Dong only)
 ```
+
+
+<br>
+<br>
+<hr>
+<br>
+<br>
+
+# 5월 19일 : 1주차 수요일
+
+
+<br>
+<br>
+<hr>
+<br>
+<br>
+
+# 5월 20일 : 1주차 목요일
+
+
+<br>
+<br>
+<hr>
+<br>
+<br>
+
+# 5월 21일 : 1주차 금요일
+- 코드 프리징 오후 2시(오전중으로 코드 데모용 코드는 프리징)
+- 강남역 마라탕 라공방 [참고](https://soo-gang.tistory.com/8)
