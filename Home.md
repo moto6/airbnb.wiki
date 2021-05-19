@@ -7,17 +7,63 @@ team-20의 airbnb 위키 페이지 입니다
 <br>
 
 # API 목록
-# 테이블
+## 테이블
 
 
 <details>
-<summary>접기/펼치기 버튼</summary>
+<summary>JSON 내용 확인 (펼치기/접기)</summary>
 <div markdown="1">
+```json
+{
+	"recommendedDTOList": [{
+		"cityName": "서울",
+		"description": "차로 30분 거리",
+		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/city/71e23854-a3c7-491c-b715-6e86233a293f.jpeg?raw=true"
+	}, {
+		"cityName": "인천",
+		"description": "차로 1시간 거리",
+		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/city/31e445ed-8b69-477b-aefd-d04dae6d0bb1.jpeg?raw=true"
+	}, {
+		"cityName": "의정부",
+		"description": "차로 1시간 거리",
+		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/city/558a403a-aeed-4829-83a6-c9b0ccf21866.jpeg?raw=true"
+	}, {
+		"cityName": "대구",
+		"description": "차로 4시간 거리",
+		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/city/f7736f4a-f8b9-4527-b46c-d0d8df856984.jpeg?raw=true"
+	}, {
+		"cityName": "대전",
+		"description": "차로 2시간 거리",
+		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/city/a0eb36e7-b468-4c5e-93b2-819e793563b2.jpeg?raw=true"
+	}, {
+		"cityName": "광주",
+		"description": "차로 4시간 거리",
+		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/city/087a8dff-a609-4084-86db-f45051c6f23a.jpeg?raw=true"
+	}, {
+		"cityName": "울산",
+		"description": "차로 5시간 거리",
+		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/city/76e5f1c6-a788-418c-a28b-f0ee29cffd41.jpeg?raw=true"
+	}, {
+		"cityName": "수원",
+		"description": "차로 1시간 거리",
+		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/city/a0eb36e7-b468-4c5e-93b2-819e793563b2.jpeg?raw=true"
+	}],
+	"themeDTOList": [{
+		"title": "자연생활을 만끽할 수 있는 숙소",
+		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/theme/7f254627-3922-4880-b8fa-545b8551117e.jpeg?raw=true"
+	}, {
+		"title": "독특한 공간",
+		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/theme/36f53e61-db8d-403c-9122-5b761c0e4264.jpeg?raw=true"
+	}, {
+		"title": "집 전체",
+		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/theme/7d82ca14-56e5-4465-8218-dcfa7d69b6ac.jpeg?raw=true"
+	}, {
+		"title": "반려동물 동반 가능",
+		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/theme/10a63pet-6aff-4313-8033-1275cec83987.jpeg?raw=true"
+	}]
+}
+```
 
-|제목|내용|
-|--|--|
-|1|1|
-|2|10|
 
 </div>
 </details>
