@@ -13,6 +13,7 @@ team-20의 airbnb 위키 페이지 입니다
 <details>
 <summary>JSON 내용 확인 (펼치기/접기)</summary>
 <div markdown="1">
+
 ```
 {
 	"recommendedDTOList": [{
@@ -62,6 +63,7 @@ team-20의 airbnb 위키 페이지 입니다
 		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/theme/10a63pet-6aff-4313-8033-1275cec83987.jpeg?raw=true"
 	}]
 }
+
 ```
 
 
