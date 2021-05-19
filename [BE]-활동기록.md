@@ -46,29 +46,14 @@ string뱃지 ( 더 낮아진 요금/ 슈퍼호스트 )
 string 이미지 url
 boolean 좋아요 누른 숙소?
 --------------
+- AccommodationSummary 클래스 * N개 짜리 리스트(배열)
 
-```
-
-  - AccommodationSummary 클래스 * N개 짜리 리스트(배열)
-
-[지도???](https://www.notion.so/d8ea13694bd34c9f811c637a3f20f4f8) 
-
-- d
-
-  - Accommodation 클래스
-
-```java
-AccommodationSummary 클래스
-
-```
-
-- d
 
 3) 숙소 예약 정보 받아서 예약해주기
-
   - post로 체크인,체크아웃, 성,유,영, 가격, →> 리턴으로는 숙소 예약확인 페이지
 
 4) 숙소 예약확인 DTO 
+  - 예약된 숙소 정보 보여주기 리스트
 ```
 
 <br>
