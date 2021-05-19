@@ -65,18 +65,18 @@ boolean 좋아요 누른 숙소?
 # 5월 18일 : 1주차 화요일
 - 한일
 ```
-- 데이터베이스 접근기술 학습(JDBC templete)
-- DTO 설계
+# 데이터베이스 접근기술 학습(JDBC templete)
+# DTO 설계
   - 테마 숙소 제안(suggestion) DTO
   - 추천 숙소 제안(suggestion) DTO
   - 숙소(Accommodation) DTO
-- 백엔드 개발 프로세스 확립
+# 백엔드 개발 프로세스 확립
   - 1) DTO 설계
   - 2) 데이터베이스 설계
   - 3) 코딩
 ```
 - 할일(수요일 쉬고 목요일)
 ```
-- 카카오 지도 api
-- (동) JDBC templete 추가학습
+# 카카오 지도 api
+# JDBC templete 추가학습(Dong only)
 ```
