@@ -12,7 +12,7 @@ team-20의 airbnb 위키 페이지 입니다
 
 - JSON 내용 확인
 <details>
-<summary>1) 메인페이지 (펼치기/접기)</summary>
+<summary>메인페이지 json (펼치기/접기)</summary>
 <div markdown="1">
 
 ```
