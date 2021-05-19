@@ -13,7 +13,7 @@ team-20의 airbnb 위키 페이지 입니다
 <details>
 <summary>JSON 내용 확인 (펼치기/접기)</summary>
 <div markdown="1">
-```json
+```
 {
 	"recommendedDTOList": [{
 		"cityName": "서울",
