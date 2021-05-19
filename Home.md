@@ -1,10 +1,8 @@
-Welcome to the airbnb wiki!
+team-20의 airbnb 위키 페이지 입니다
+
+- 1주차 회고
+- [BE] 활동기록
+- 활동기록😊
 
 
-
- Pages 4
-Find a Page…
-Home
-1주차 회고
-[BE] 활동기록
-활동기록😊
+# API 목록
