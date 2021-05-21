@@ -21,7 +21,7 @@ team-20의 airbnb 위키 페이지 입니다
 | 7    |                             |              |                |
 
 
-### 메인페이지 json
+### 1) 메인페이지 화면 구성 데이터
 <details>
 <summary> 펼치기/접기 </summary>
 <div markdown="1">
@@ -81,6 +81,18 @@ team-20의 airbnb 위키 페이지 입니다
 </details>
 
 
+### 2) 숙소 정보 데이터
+<details>
+<summary> 펼치기/접기 </summary>
+<div markdown="1">
+```
+
+
+```
+</div>
+</details>
+
+
 ### POST
 
 | 번호 | 구분 | URL  |
@@ -107,12 +119,9 @@ team-20의 airbnb 위키 페이지 입니다
 <details>
 <summary> 펼치기/접기 </summary>
 <div markdown="1">
-
 ```
 
 
 ```
-
-
 </div>
 </details>
