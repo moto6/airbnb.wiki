@@ -10,28 +10,24 @@
 <br><br>
 
 
-// 템플릿 
 ## 0518 (화) 활동기록 😎
 
 - Home HeroSection, TourSection, FooterSection
 
 <br><br>
 
-// 템플릿 
 ## 0519 (수) 활동기록 😎
 
 - Home Search 전체적인 UI 구성
 
 
 <br><br>
-// 템플릿 
 ## 0520 (목) 활동기록 😎
 
 - Search - checkin, Checkout, Price, People 각 modal  띄움
 
 
 <br><br>
-// 템플릿 
 ## 0521 (금) 활동기록 😎
 ### 🧡FE
 - API 협의 ( 날짜 데이터 = string
