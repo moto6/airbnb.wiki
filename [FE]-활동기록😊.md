@@ -63,6 +63,13 @@
 ## 0525 (화) 활동기록 😎
 ### 🧡FE
 - 요금쪽 Range Slider 아래 슬라이드바 구현 완료
+- Calendar `UI` `Click event` `data` 구현 
+
+
+<br><br>
+## 0526 (수) 활동기록 😎
+### 🧡FE
+- 
 
 
 <br><br>
