@@ -12,12 +12,19 @@
 - 개발결과물 입니다
 <br><br>
 - ![g](https://user-images.githubusercontent.com/71004200/119936528-48c07600-bfc4-11eb-89e6-358575fe2735.png)
+- 숙소 검색 페이지
 <br><br>
 - ![g](https://user-images.githubusercontent.com/71004200/119936591-6097fa00-bfc4-11eb-9dd3-70a9ea53c821.png)
+- 가까운 여행지 둘러보기, 테마별 추천 숙소 를 보여주는 페이지 입니다
+
 <br><br>
 - ![g](https://user-images.githubusercontent.com/71004200/119936692-86bd9a00-bfc4-11eb-8ed4-4946d8a12615.png)
+- 캐로셀로 캘린더를 구현했습니다
+
 <br><br>
 - ![g](https://user-images.githubusercontent.com/71004200/119936724-9341f280-bfc4-11eb-9656-f8b9ccddd9b8.png)
+- 가격범위 낮은값~ 높은값 슬라이더 두개로 표시하고 있습니다
+- 
 <br><br>
 - ![g](https://user-images.githubusercontent.com/71004200/119936780-a81e8600-bfc4-11eb-86cc-5328fbf84373.png)
 <br><br>
