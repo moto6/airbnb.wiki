@@ -19,6 +19,8 @@
 <br><br>
 - ![g](https://user-images.githubusercontent.com/71004200/119936591-6097fa00-bfc4-11eb-9dd3-70a9ea53c821.png)
 - 가까운 여행지 둘러보기, 테마별 추천 숙소 를 보여주는 페이지 입니다
+- ![ㅎ](https://user-images.githubusercontent.com/31065684/119950795-36e7ce80-bfd6-11eb-9e0f-c321035bb866.png)
+
 
 <br><br>
 - ![g](https://user-images.githubusercontent.com/71004200/119936692-86bd9a00-bfc4-11eb-8ed4-4946d8a12615.png)
@@ -37,6 +39,12 @@
 - 마킹한 지점은(코쿼, 양재역, 코쿼벅스)
 - 줌아웃 되면 클러스터가 묶여서 마커가 숫자로 표시되는 기능
 - 마커 위에 마우스를 올리면 도움말이 표시
+- ![ㄹ](https://user-images.githubusercontent.com/31065684/119950755-26375880-bfd6-11eb-80f9-ff48b8b80515.png
+)
+
+# 지역검색
+- ![ㄹ](https://user-images.githubusercontent.com/31065684/119950850-4c5cf880-bfd6-11eb-995c-7b7784e212eb.png)
+- ![ㄹ](https://user-images.githubusercontent.com/31065684/119950912-5b43ab00-bfd6-11eb-8e59-cb56381e4dc0.png)
 
 # API 문서
 https://github.com/d-h-k/airbnb/wiki
