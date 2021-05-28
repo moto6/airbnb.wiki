@@ -186,6 +186,7 @@ team-20의 airbnb 위키 페이지 입니다
 
 - 위 searchConditions 은 쿼리스트링 입력을 메아리(에코)해줌
 ```
+@RequestParam(required = false) String location
 @RequestParam(required = false) String checkin
 @RequestParam(required = false) String checkout
 @RequestParam(required = false) Integer adults
