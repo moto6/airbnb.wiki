@@ -8,7 +8,6 @@
 <br><br><br><br><br>
 
 # 결과물
-- ![ㅎ](https://user-images.githubusercontent.com/71919983/119937928-8b834d80-bfc6-11eb-9bc2-b83a1c2b9117.gif)
 
 ![화면 기록 2021-05-28 오후 4 32 03 mov](https://user-images.githubusercontent.com/71919983/119947364-9fcd4780-bfd2-11eb-8d43-cc1204010d9b.gif)
 
