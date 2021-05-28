@@ -96,7 +96,7 @@ team-20의 airbnb 위키 페이지 입니다
 		"charge": 75000,
 		"badge": "",
 		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/acmd/10.jpeg?raw=true",
-		"like": false
+		"like": true
 	}, {
 		"id": 2,
 		"title": "교보문고 인접거리, 강남대로 중심 최고의 전망",
@@ -105,7 +105,7 @@ team-20의 airbnb 위키 페이지 입니다
 		"charge": 96000,
 		"badge": "",
 		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/acmd/12.jpeg?raw=true",
-		"like": false
+		"like": true
 	}, {
 		"id": 3,
 		"title": "스튜디오 오아시스 스위트(Studio Oasis Suite) 양재역 5분 거리",
@@ -159,12 +159,40 @@ team-20의 airbnb 위키 페이지 입니다
 		"charge": 52567,
 		"badge": "",
 		"image": "https://github.com/d-h-k/airbnb/blob/dev-BE/images/acmd/8.jpeg?raw=true",
-		"like": false
-	}]
+		"like": true
+	}],
+	"searchConditions": {
+		"location": null,
+		"checkin": null,
+		"checkout": null,
+		"adults": null,
+		"children": null,
+		"infants": null
+	}
 }
 
 ```
 
+```
+"searchConditions": {
+		"location": null,
+		"checkin": null,
+		"checkout": null,
+		"adults": null,
+		"children": null,
+		"infants": null
+	}
+```
+
+- 위 searchConditions 은 쿼리스트링 입력을 메아리(에코)해줌
+```
+@RequestParam(required = false) String checkin
+@RequestParam(required = false) String checkout
+@RequestParam(required = false) Integer adults
+@RequestParam(required = false) Integer children
+@RequestParam(required = false) Integer infants
+
+```
 </div>
 </details>
 
