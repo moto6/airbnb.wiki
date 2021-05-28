@@ -9,6 +9,7 @@
 
 # 결과물
 - ![ㅎ](https://user-images.githubusercontent.com/71919983/119937928-8b834d80-bfc6-11eb-9bc2-b83a1c2b9117.gif)
+- 개발결과물 입니다
 <br><br>
 - ![g](https://user-images.githubusercontent.com/71004200/119936528-48c07600-bfc4-11eb-89e6-358575fe2735.png)
 <br><br>
