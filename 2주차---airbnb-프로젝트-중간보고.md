@@ -27,10 +27,14 @@
 - 
 <br><br>
 - ![g](https://user-images.githubusercontent.com/71004200/119936780-a81e8600-bfc4-11eb-86cc-5328fbf84373.png)
+- 성인, 어린이 유아
 <br><br>
 - ![g](https://user-images.githubusercontent.com/71004200/119937133-3561da80-bfc5-11eb-88ae-c68ce3400f54.png)
+- 카카오 지도 API 만 단독으로 테스트 
+- 마킹한 지점은(코쿼, 양재역, 코쿼벅스)
+- 줌아웃 되면 클러스터가 묶여서 마커가 숫자로 표시되는 기능
+- 마커 위에 마우스를 올리면 도움말이 표시
 
-# 백엔드 한일
+# API 문서
 https://github.com/d-h-k/airbnb/wiki
 
-# 프론트엔드 한일
