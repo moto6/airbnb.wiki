@@ -123,7 +123,15 @@ boolean 좋아요 누른 숙소?
 # 5월 26,7,8일 : 2주차 수,목,금요일
 - 수요일 : 이유없는 넉다운
 - 목요일 : 면접보고 넉다운
-![ㅇㅇ](https://user-images.githubusercontent.com/31065684/119942789-30088e00-bfcd-11eb-9dc4-156169dcaf2e.png)
+- 금요일(오늘) :  안오고싶어서 
+- ![ㅇㅇ](https://user-images.githubusercontent.com/31065684/119942789-30088e00-bfcd-11eb-9dc4-156169dcaf2e.png)
+```
+비도 오고 그래서 코쿼 안오고싶은 생각이 나서
+생각이 나서 그래서 그랬던거지
+별 의미 없지
+우산 속에 숨어서 코쿼에 왔어
+```
+
 <br>
 <br>
 <hr>
