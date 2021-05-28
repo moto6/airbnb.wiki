@@ -121,8 +121,9 @@ boolean 좋아요 누른 숙소?
 <br>
 
 # 5월 26,7,8일 : 2주차 수,목,금요일
-- 수요일 : 
-
+- 수요일 : 이유없는 넉다운
+- 목요일 : 면접보고 넉다운
+![ㅇㅇ](https://user-images.githubusercontent.com/31065684/119942789-30088e00-bfcd-11eb-9dc4-156169dcaf2e.png)
 <br>
 <br>
 <hr>
