@@ -55,6 +55,19 @@
 - reservation 페이지 UI 얼추 완성
 - kakaoMap API 불러오기 완료
 
+
+## 0602 (수) 활동기록 😎
+- reservation 페이지 UI 완성
+- Home API fetch로 바꾸기
+
+
+## 0603 (목) 활동기록 😎
+- `PayModal`숙소예약 모달 완성
+- OAuth 로그인 기능 구현
+- 로그인 상태에 따른 CSS 구현
+- `Loader` 로딩페이지 구현 
+
+
 ---
 
 ### 🎨🎨🎨템플릿(복사해서 씁시당~✍😊🧡💛💚 ~
