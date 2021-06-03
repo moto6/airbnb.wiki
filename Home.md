@@ -204,9 +204,9 @@ team-20의 airbnb 위키 페이지 입니다
 
 | 번호 | 메서드 | 구분 | URL  |
 | ---- | ------ | ---- | ---- |
-| 1    | Get    |      |      |
-| 2    |        |      |      |
-| 3    |        |      |      |
+| 1    | Get    |      | /auth/github/callback     |
+| 2    |        |      | /auth/github     |
+| 3    |        |      | /auth     |
 
 
 
