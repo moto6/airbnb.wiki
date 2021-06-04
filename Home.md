@@ -15,12 +15,12 @@ team-20의 airbnb 위키 페이지 입니다
 | 1    | 메인페이지 화면 구성 데이터    | /suggestions   | GET | http://3.35.226.74/suggestions |
 | 2    | 숙소 정보 데이터 조회        |  /airbnb       | GET | http://3.35.226.74/airbnb        |
 | 3    | 숙소 정보 데이터 추가       |  /airbnb       | POST |         |
-| 4    | 좋아요 누른 > 숙소 데이터 조회  |  /airbnb/like  | GET |               |
+| 4    | 좋아요 누른 > 숙소 데이터 조회  |  /airbnb/like  | GET |   http://3.35.226.74/airbnb/like     |
 | 5    | 좋아요 누르기               |  /airbnb/like/{acmdId}  | POST |               |
 | 6    | 좋아요 취소                |  /airbnb/like/{acmdId}  | DELETE |               |
 | 7    | 숙소 예약              |   /booking    |    POST   |  |
-| 8    | 숙소 예약 취소          |   /booking/{bookingId}   | DELETE       |
-| 9    | 숙소 예약내역 조회       |   /booking/{bookingId}   | GET        |
+| 8    | 숙소 예약 취소          |   /booking/{bookingId}   | DELETE       |  |
+| 9    | 숙소 예약내역 조회       |   /booking/{bookingId}   | GET        |  http://3.35.226.74/booking/{bookingId} |
 |     |                     |              |                |
 
 
