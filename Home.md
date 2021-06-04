@@ -1,5 +1,6 @@
 team-20의 airbnb 위키 페이지 입니다
 ## 글목록
+[FE] [notion 링크](https://www.notion.so/airdnd-93baaf67ed4544d9a3b40d1aa4a7dab6)
 - 1주차 회고
 - [BE] 활동기록
 - 활동기록😊
